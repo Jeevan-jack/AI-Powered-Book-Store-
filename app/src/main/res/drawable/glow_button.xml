@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow/Glow -->
+    <item>
+        <shape>
+            <corners android:radius="28dp" />
+            <gradient
+                android:startColor="#408E2DE2"
+                android:endColor="#404A00E0"
+                android:angle="45" />
+            <padding
+                android:bottom="2dp"
+                android:left="2dp"
+                android:right="2dp"
+                android:top="2dp" />
+        </shape>
+    </item>
+    <!-- Main Button -->
+    <item>
+        <ripple android:color="#40FFFFFF">
+            <item>
+                <shape>
+                    <gradient
+                        android:startColor="#8E2DE2"
+                        android:endColor="#4A00E0"
+                        android:angle="45" />
+                    <corners android:radius="28dp" />
+                </shape>
+            </item>
+        </ripple>
+    </item>
+</layer-list>

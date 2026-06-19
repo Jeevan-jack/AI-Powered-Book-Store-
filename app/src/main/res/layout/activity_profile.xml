@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_start">
+
+    <!-- Background Gradient Overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_gradient"
+        android:alpha="0.8"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottomNav"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/main"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="40dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:text="Account Settings"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:fontFamily="sans-serif-black"
+                android:letterSpacing="-0.02"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"/>
+
+            <!-- PROFILE AVATAR SECTION -->
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/avatarCard"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    app:cardCornerRadius="50dp"
+                    app:cardBackgroundColor="#1AFFFFFF"
+                    app:cardElevation="0dp"
+                    android:clickable="true"
+                    android:focusable="true">
+                    <ImageView
+                        android:id="@+id/profileImageView"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="0dp"
+                        android:scaleType="centerCrop"
+                        android:src="@android:drawable/ic_menu_myplaces"/>
+                </androidx.cardview.widget.CardView>
+
+                <!-- EDIT BUTTON -->
+                <ImageView
+                    android:id="@+id/editProfileBtn"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_alignBottom="@+id/avatarCard"
+                    android:layout_alignEnd="@+id/avatarCard"
+                    android:background="@drawable/icon_circle"
+                    android:backgroundTint="@color/accent_primary"
+                    android:padding="8dp"
+                    android:src="@android:drawable/ic_menu_edit"
+                    app:tint="#FFFFFF"
+                    android:elevation="4dp"/>
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/profileName"
+                android:text="Name Loading..."
+                android:textColor="#FFFFFF"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/profileEmail"
+                android:text="Email Loading..."
+                android:textColor="#B3FFFFFF"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/profilePhone"
+                android:text="Phone Loading..."
+                android:textColor="#B3FFFFFF"
+                android:textSize="14sp"
+                android:layout_marginTop="2dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#1AFFFFFF"
+                android:layout_marginVertical="24dp"/>
+
+            <!-- MENU OPTIONS - Reordered as requested -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/myStoriesBtn"
+                android:text="📖 My Published Stories"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/premium_button"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="start|center_vertical"
+                android:paddingStart="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/myFavoritesBtn"
+                android:text="⭐ My Favorite Books"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/premium_button"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="start|center_vertical"
+                android:paddingStart="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/myOrdersBtn"
+                android:text="🛍️ Order History"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/premium_button"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="start|center_vertical"
+                android:paddingStart="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/myLibraryBtn"
+                android:text="📚 My E-Book Library"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/premium_button"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:gravity="start|center_vertical"
+                android:paddingStart="24dp"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:minHeight="32dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/logoutBtn"
+                android:text="Sign Out"
+                android:background="@drawable/input_bg"
+                android:backgroundTint="#26FF5252"
+                android:textColor="#FF5252"
+                android:textAllCaps="false"
+                android:textStyle="bold"
+                android:layout_marginBottom="32dp"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- BOTTOM NAVIGATION -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#1E1E2E"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        app:elevation="16dp"
+        app:itemIconSize="24dp"
+        app:itemIconTint="#FFFFFF"
+        app:itemPaddingBottom="4dp"
+        app:itemPaddingTop="4dp"
+        app:itemRippleColor="#FFFFFF"
+        app:itemTextColor="#FFFFFF"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_menu" />
+
+</RelativeLayout>

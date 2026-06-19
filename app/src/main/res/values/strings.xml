@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">BookStore</string>
+    <string name="welcome_back">Welcome Back</string>
+    <string name="login_continue">Login to continue</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="register_text">Don\'t have an account? Register</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="forgot_password">Forgot Password?</string>
+
+    <string name="create_account">Create Account</string>
+    <string name="register_to_start">Register to start reading</string>
+    <string name="full_name">Full Name</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="select_role">Select Role</string>
+    <string name="reader">Reader</string>
+    <string name="admin">Admin</string>
+    <string name="register">Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Admin Dashboard Strings -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="total_books">Total Books</string>
+    <string name="total_users">Total Users</string>
+    <string name="orders">Orders</string>
+    <string name="revenue">Revenue</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="add_new_book">Add New Book</string>
+    <string name="manage_inventory">Manage Inventory</string>
+    <string name="view_orders">View Orders</string>
+    <string name="user_management">User Management</string>
+    <string name="zero">0</string>
+    <string name="rupee_zero">₹0</string>
+    <string name="logout">Logout</string>
+
+    <!-- Inventory Management -->
+    <string name="inventory_title">Inventory</string>
+    <string name="books_count_format">%1$d Books</string>
+    <string name="search_books_hint">Search books...</string>
+    <string name="no_books_found">No books found</string>
+    <string name="add_book">Add Book</string>
+    <string name="book_author_genre_format">By %1$s | %2$s</string>
+    <string name="price_format">₹%1$.2f</string>
+    <string name="delete_story_title">Delete Story</string>
+    <string name="delete_story_message">Are you sure you want to delete \'%1$s\'? This cannot be undone.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="deleted_successfully">Deleted successfully</string>
+    <string name="updated_successfully">Updated!</string>
+    <string name="content_desc_edit">Edit Book</string>
+    <string name="content_desc_delete">Delete Book</string>
+    <string name="content_desc_back">Back</string>
+    <string name="content_desc_search">Search Icon</string>
+    <string name="content_desc_empty_inventory">Empty Inventory</string>
+
+    <!-- Edit Book Dialog -->
+    <string name="edit_story_details">Edit Story Details</string>
+    <string name="hint_title">Title</string>
+    <string name="hint_author">Author</string>
+    <string name="hint_genre">Genre</string>
+    <string name="hint_price">Price</string>
+    <string name="save_changes">Save Changes</string>
+
+    <!-- Add Book Activity -->
+    <string name="error_fill_fields">Please fill all fields</string>
+    <string name="error_must_login">Error: You must be logged in to add books</string>
+    <string name="book_added_success">Book Added Successfully!</string>
+    <string name="permission_denied_admin">Permission Denied: Only Admins can add books!</string>
+    <string name="error_generic">Error: %1$s</string>
+    <string name="hint_enter_title">Enter book title</string>
+    <string name="hint_enter_author">Enter author name</string>
+    <string name="hint_price_decimal">0.00</string>
+    <string name="hint_image_url">https://example.com/image.jpg</string>
+    <string name="hint_story_description">Enter the full story or a long description...</string>
+    <string name="label_book_title">Book Title</string>
+    <string name="label_author_name">Author Name</string>
+    <string name="label_category">Category</string>
+    <string name="label_price">Price ($)</string>
+    <string name="label_cover_image_url">Cover Image URL</string>
+    <string name="label_story_description">Story / Description</string>
+    <string name="btn_add_book_to_store">Add Book to Store</string>
+
+    <!-- Delivery Details -->
+    <string name="delivery_details_title">Delivery Details</string>
+    <string name="shipping_address_label">SHIPPING ADDRESS</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_address">House No., Building, Street Name</string>
+    <string name="hint_city">City</string>
+    <string name="hint_pincode">Pincode</string>
+    <string name="hint_mobile_number">Mobile Number</string>
+    <string name="btn_continue_to_payment">Continue to Payment</string>
+    <string name="error_fill_delivery">Please fill all delivery details</string>
+    <string name="cart_items">Cart Items</string>
+    <string name="order_preview_format">%1$d Copy • %2$s</string>
+
+    <!-- Order History -->
+    <string name="my_orders">My Orders</string>
+    <string name="active_orders">Active</string>
+    <string name="completed_orders">Completed</string>
+    <string name="recent_shipments">RECENT SHIPMENTS</string>
+    <string name="order_status_format">Status: %1$s</string>
+    <string name="error_database">Database Error</string>
+
+    <!-- AI Story Generation -->
+    <string name="generating_story">Generating your story, please wait...</string>
+    <string name="error_generating">Failed to generate story. Please try again.</string>
+    <string name="error_occured">An error occurred: %1$s</string>
+    <string name="enter_prompt">Please enter a prompt first!</string>
+</resources>

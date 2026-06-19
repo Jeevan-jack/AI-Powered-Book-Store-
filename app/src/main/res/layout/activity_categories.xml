@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_start">
+
+    <!-- Background Gradient Overlay -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_gradient"
+        android:alpha="0.8"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottomNav"
+        android:clipToPadding="false"
+        android:paddingBottom="24dp">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="40dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="Explore Genres"
+                android:textSize="32sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:fontFamily="sans-serif-black"
+                android:letterSpacing="-0.02"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="Find the perfect story for your mood"
+                android:textColor="#B3FFFFFF"
+                android:textSize="14sp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="32dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <!-- CATEGORY CARDS -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/loveBtn"
+                android:text="❤️ Love Stories"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/premium_button"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:elevation="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/horrorBtn"
+                android:text="👻 Horror Stories"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/premium_button"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:elevation="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/fantasyBtn"
+                android:text="🧙 Fantasy Stories"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/premium_button"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:elevation="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/motivationBtn"
+                android:text="💡 Motivational Stories"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/premium_button"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:elevation="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/thrillerBtn"
+                android:text="🎬 Thriller Stories"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/premium_button"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:elevation="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- BOTTOM NAVIGATION -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="#1E1E2E"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        app:elevation="16dp"
+        app:itemIconSize="24dp"
+        app:itemIconTint="#FFFFFF"
+        app:itemPaddingBottom="4dp"
+        app:itemPaddingTop="4dp"
+        app:itemRippleColor="#FFFFFF"
+        app:itemTextColor="#FFFFFF"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_menu" />
+
+</RelativeLayout>

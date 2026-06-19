@@ -1,0 +1,58 @@
+<resources xmlns:tools="http://schemas.microsoft.com/tools">
+
+    <!-- Base application theme -->
+    <style name="Base.Theme.AIBookStore" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- GLOBAL FONT - Using sans-serif for a clean, modern base -->
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+
+        <!-- Primary Color -->
+        <item name="colorPrimary">@color/accent_primary</item>
+
+        <!-- Default Text Appearance -->
+        <item name="android:textAppearance">@style/TextAppearance.AIBookStore.Body</item>
+
+    </style>
+
+    <!-- Main Theme -->
+    <style name="Theme.AIBookStore" parent="Base.Theme.AIBookStore" />
+
+    <!-- Custom Alert Dialog Style -->
+    <style name="CustomAlertDialog" parent="Theme.Material3.DayNight.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowMinWidthMajor">90%</item>
+        <item name="android:windowMinWidthMinor">90%</item>
+    </style>
+
+    <!-- Body Text (Clean & Readable) -->
+    <style name="TextAppearance.AIBookStore.Body" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="fontFamily">sans-serif</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+
+    <!-- Headings (Premium Serif for Book feel) -->
+    <style name="TextAppearance.AIBookStore.Heading" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">serif</item>
+        <item name="fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+
+    <!-- Bold Titles (Modern Heavy Weight) -->
+    <style name="TextAppearance.AIBookStore.BoldTitle" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="fontFamily">sans-serif-black</item>
+    </style>
+
+
+    <!-- Input Fields & Labels -->
+    <style name="AppTextAppearance.Serif" parent="TextAppearance.MaterialComponents.Subtitle2">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="fontFamily">sans-serif-medium</item>
+    </style>
+
+</resources>

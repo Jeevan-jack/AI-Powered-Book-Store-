@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "935708153228",
+    "project_id": "ai-book-store-22e55",
+    "storage_bucket": "ai-book-store-22e55.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935708153228:android:c30e8524ca0847f229b2a9",
+        "android_client_info": {
+          "package_name": "com.jeevan.aibookstore"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCH3K0bYzvAZ9AxuzZSvHFM5FU2PxPGKa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#1E1E2E">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="@string/edit_story_details" android:textColor="#FFFFFF"
+        android:textSize="20sp" android:textStyle="bold" android:layout_marginBottom="20dp"/>
+
+    <EditText android:id="@+id/editTitle" android:layout_width="match_parent" android:layout_height="50dp"
+        android:hint="@string/hint_title" android:background="@drawable/premium_input" android:paddingHorizontal="12dp"
+        android:textColor="#FFFFFF" android:textColorHint="#80FFFFFF" android:layout_marginBottom="12dp"
+        android:importantForAutofill="no" android:inputType="text"/>
+
+    <EditText android:id="@+id/editAuthor" android:layout_width="match_parent" android:layout_height="50dp"
+        android:hint="@string/hint_author" android:background="@drawable/premium_input" android:paddingHorizontal="12dp"
+        android:textColor="#FFFFFF" android:textColorHint="#80FFFFFF" android:layout_marginBottom="12dp"
+        android:importantForAutofill="no" android:inputType="textPersonName"/>
+
+    <EditText android:id="@+id/editGenre" android:layout_width="match_parent" android:layout_height="50dp"
+        android:hint="@string/hint_genre" android:background="@drawable/premium_input" android:paddingHorizontal="12dp"
+        android:textColor="#FFFFFF" android:textColorHint="#80FFFFFF" android:layout_marginBottom="12dp"
+        android:importantForAutofill="no" android:inputType="text"/>
+
+    <EditText android:id="@+id/editPrice" android:layout_width="match_parent" android:layout_height="50dp"
+        android:hint="@string/hint_price" android:inputType="numberDecimal" android:background="@drawable/premium_input"
+        android:paddingHorizontal="12dp" android:textColor="#FFFFFF" android:textColorHint="#80FFFFFF" android:layout_marginBottom="24dp"
+        android:importantForAutofill="no"/>
+
+    <Button android:id="@+id/btnSaveUpdate" android:layout_width="match_parent" android:layout_height="56dp"
+        android:text="@string/save_changes" android:background="@drawable/premium_button" android:textColor="#FFFFFF" android:textStyle="bold"/>
+</LinearLayout>
